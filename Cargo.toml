@@ -1,0 +1,18 @@
+[package]
+name = "rs_cli"
+version = "0.1.0"
+edition = "2024"
+authors = ["ma1688 <764575877@qq.com>"]
+description = "A Rust CLI application"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/ma1688/rs_cli.git"
+rust-version = "1.85"
+# homepage = "https://github.com/ma1688/rs_cli"
+# documentation = "https://docs.rs/rs_cli"
+# keywords = ["cli", "template"]
+# categories = ["command-line-utilities"]
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
